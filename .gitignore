@@ -1,0 +1,7 @@
+# Visual Studio ignores
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+report_*.json
